@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Waifu Message</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Waifu Message</h1>
+        <p class="lead">Kirim pesan ke waifu. (ga suka karbit).</p>
+      </header>
+
+      <main>
+        <div class="card">
+          <form action="/render" method="post">
+            <label for="payload">Tulis pesanmu: </label>
+            <textarea id="payload" name="payload" rows="6" placeholder="Contoh: Hello {{7*7}} atau {{config['DEBUG']}}"></textarea>
+            <div class="controls">
+              <button type="submit" class="btn">Kirim</button>
+              <small class="muted">Max 1500 char — strict checks applied.</small>
+            </div>
+          </form>
+        </div>
+
+        <aside class="waifu">
+          <div class="waifu-card">
+            <div class="waifu-art"></div>
+            <div class="waifu-text">Hai~ Aku Waifu-san. Ceritain sesuatu padaku~</div>
+          </div>
+        </aside>
+      </main>
+
+      <footer>
+      </footer>
+    </div>
+  </body>
+</html>

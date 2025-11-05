@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  waifu-ssti:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: Karbit-web
+    container_name: karbit-web
+    ports:
+      - "10000:10000"        
+    restart: unless-stopped
+    environment:
+      - FLASK_ENV=production

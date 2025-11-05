@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Hasil — Waifu Message</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Hasil</h1>
+      </header>
+
+      <main>
+        <div class="card">
+          {% if error %}
+          <div class="alert error">{{ error }}</div>
+          <div class="hint">Payload kamu: <code>{{ payload }}</code></div>
+          {% endif %} {% if result_html %}
+          <div class="result">{{ result_html | safe }}</div>
+          {% elif result_text %}
+          <pre class="result">{{ result_text }}</pre>
+          {% else %} {% if not error %}
+          <div class="alert muted">Tidak ada output.</div>
+          {% endif %} {% endif %}
+          <div class="back">
+            <a href="/" class="btn ghost">Kembali</a>
+          </div>
+        </div>
+      </main>
+
+      <footer>
+        <small>Good luck — jangan jadi karbit yaa!</small>
+      </footer>
+    </div>
+  </body>
+</html>
